@@ -1,0 +1,95 @@
+arduino troubleshooter
+arduino uno r3 diagnostic assistant
+arduino troubleshooter
+arduino uno r3 diagnostic assistant
+
+select a diagnostic category:
+
+1. USB Connection Issues
+   available scenarios: 1
+2. Sketch Upload Errors
+   available scenarios: 2
+3. Library and Driver Issues
+   available scenarios: 1
+4. Power Supply Issues
+   available scenarios: 1
+5. Compilation Errors
+   available scenarios: 1
+6. Digital and Analog Pin Issues
+   available scenarios: 1
+7. Sensor and Module Issues
+   available scenarios: 1
+8. Serial Communication Issues
+   available scenarios: 1
+
+you can also enter a scenario code directly, for example: 2.1
+
+select a category (1-8) or scenario code: 1
+selected diagnostic scenario:
+category: USB Connection Issues
+scenario: Arduino Uno R3 is not detected
+scenario id: USB_NO_PORT
+diagnostic mode: guided
+guided diagnostic
+
+please answer the following questions to help identify the problem.
+question 1:
+which operating system are you using?
+1. Windows
+2. macOS
+3. Linux
+your answer (enter number): 2
+question 2:
+is the ON power LED on the Arduino Uno R3 illuminated when the board is connected via USB?
+1. Yes
+2. No
+3. I don't know
+your answer (enter number): 1
+question 3:
+does your computer detect the Arduino Uno R3 or display an unknown USB device?
+
+where to check:
+open System Information and select Hardware > USB. look for Arduino Uno or a newly connected USB device.
+1. Yes
+2. Unknown USB device
+3. No
+4. I don't know
+your answer (enter number): 2
+question 4:
+does Arduino IDE display an available port for your Arduino Uno R3?
+
+instruction:
+in Arduino IDE 2, open the board selector or Tools > Port. check whether a port corresponding to your Arduino Uno R3 is listed.
+1. Yes
+2. No
+3. I don't know
+your answer (enter number): 1
+diagnostic result
+
+diagnosis:
+the computer detects a USB device but does not identify it as the Arduino Uno R3. the exact device identity must be checked before determining the cause.
+
+diagnostic branch:
+USB_UNKNOWN_DEVICE
+
+recommended actions:
+1. disconnect and reconnect Arduino Uno R3. check whether the same unknown USB device disappears and reappears.
+2. try a known working USB data cable and connect the board directly to the computer, without a USB hub.
+3. check the exact device name displayed by your operating system.
+4. if the device is identified as unknown device, composite device, ATmega16U2 DFU, or ATmega8U2 DFU, consult the official UNO Rev3 USB-to-serial firmware recovery instructions. confirm the device identity before attempting firmware recovery.
+5. verify that the port shown in Arduino IDE belongs to the Arduino Uno R3. disconnect the Uno and check whether that port disappears.
+
+suggested follow-up question:
+what exact device name does your operating system display for the connected board?
+
+status:
+needs_follow_up
+searching the arduino documentation...
+document retrieval warning:
+documentation search could not be completed: [Errno 2] No such file or directory: 'data/processed/documentation.csv'
+documentation retrieval
+no documentation results were returned.
+scenario: Arduino Uno R3 is not detected
+diagnostic branch: USB_UNKNOWN_DEVICE
+diagnostic status: needs_follow_up
+the recommendations are based on predefined diagnostic rules and arduino documentation.
