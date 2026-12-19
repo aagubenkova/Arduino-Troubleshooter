@@ -1,15 +1,8 @@
 <h1 align="center">Arduino Uno R3 Troubleshooter</h1>
 <p align="center">
-  A model that deals with the Arduino challenges. 
+  Arduino Uno R3 Troubleshooter is a rule-based diagnostic assistant designed to help users identify and resolve common problems when working with the Arduino Uno R3 board.
+  The system provides diagnostic scenarios, possible causes, troubleshooting steps, recommendations, and links to official Arduino documentation
 </p>
-
-
-## Project Overview
-
-Arduino Uno R3 Troubleshooter is a rule-based diagnostic assistant designed to help users identify and resolve common problems when working with the Arduino Uno R3 board.
-
-The system provides diagnostic scenarios, possible causes, troubleshooting steps, recommendations, and links to official Arduino documentation.
-
 ## Target Audience
 
 - Arduino beginners and students.
