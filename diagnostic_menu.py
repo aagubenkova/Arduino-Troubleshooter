@@ -6,25 +6,21 @@ from diagnostic_scenarios import (
 def display_menu():
     print("ARDUINO TROUBLESHOOTER")
     print("Arduino Uno R3 Diagnostic Assistant")
-
-    print("\nSelect a diagnostic category:\n")
+    print("Select a diagnostic category:")
 
     for category_id, category_name in CATEGORIES.items():
         scenarios = get_scenarios_by_category(category_id)
-
         print(f"{category_id}. {category_name}")
         print(f"   Available scenarios: {len(scenarios)}")
-
-    print("\nYou can also enter a scenario code directly, for example: 2.1")
+    print("You can also enter a scenario code directly, for example: 2.1")
 
 
 
 def select_scenario():
     while True:
         display_menu()
-
         choice = input(
-            "\nSelect a category (1-8) or scenario code: "
+            "Select a category (1-8) or scenario code: "
         ).strip()
 
         direct_scenario = get_scenario(choice)
@@ -45,7 +41,7 @@ def select_scenario():
             continue
         if len(scenarios) == 1:
             return scenarios[0]
-        print(f"\n{CATEGORIES[category_id]}")
+        print(f"{CATEGORIES[category_id]}")
   
 
         for index, scenario in enumerate(scenarios, start=1):
@@ -55,7 +51,7 @@ def select_scenario():
             )
 
         scenario_choice = input(
-            "\nSelect a scenario number or enter its code: "
+            "Select a scenario number or enter its code: "
         ).strip()
         selected = get_scenario(scenario_choice)
         if selected and selected["category_id"] == category_id:
@@ -72,6 +68,6 @@ def select_scenario():
 
 if __name__ == "__main__":
     selected = select_scenario()
-    print("\nSelected scenario:")
+    print("Selected scenario:")
     print(selected["name"])
     print("Mode:", selected["mode"])
