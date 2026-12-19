@@ -17,7 +17,7 @@ sample_tokens = tokenize(sample_text)
 
 print("Document title:", df.loc[0, "title"])
 print(sample_tokens[:30])
-print("\nTotal tokens:", len(sample_tokens))
+print("Total tokens:", len(sample_tokens))
 technical_examples = [
     "analogRead",
     "Serial.begin",
@@ -51,11 +51,11 @@ all_tokens = []
 for tokens in df["tokens"]:
     all_tokens.extend(tokens)
 word_frequency = Counter(all_tokens)
-print("\nTOP 30 MOST FREQUENT TOKENS")
+print("top-30")
 
 for word, frequency in word_frequency.most_common(30):
     print(f"{word}: {frequency}")
-print("\nUNIQUE TOKENS:", len(word_frequency))
+print("unique:", len(word_frequency))
 
 
 
