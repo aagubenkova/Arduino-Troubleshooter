@@ -93,7 +93,7 @@ def create_rule_based_result(scenario, rule):
 def display_list(title, items):
     if not items:
         return
-    print(f"\n{title}")
+    print(f"{title}")
 
     for index, item in enumerate(items, start=1):
         if isinstance(item, dict):
@@ -107,10 +107,9 @@ def display_list(title, items):
 
 def display_diagnostic_result(result):
     result = validate_diagnostic_result(result)
-    print("DIAGNOSTIC RESULT")
-    print("\nDiagnosis:")
+    print("Diagnosis:")
     print(result["diagnosis"])
-    print("\nDiagnostic branch:")
+    print("Diagnostic branch:")
     print(result["branch_id"])
 
     display_list(
@@ -129,16 +128,16 @@ def display_diagnostic_result(result):
     )
 
     if result["follow_up_question"]:
-        print("\nSuggested follow-up question:")
+        print("Suggested follow-up question:")
         print(result["follow_up_question"])
 
     if result["source_urls"]:
-        print("\nOfficial documentation:")
+        print("Official documentation:")
 
         for source in result["source_urls"]:
             print(f"- {source}")
 
-    print("\nStatus:")
+    print("Status:")
     print(result["status"])
 
 def build_retrieval_query(
@@ -201,7 +200,7 @@ def run_document_retrieval(query, scenario_id):
         return results
 
     except Exception as error:
-        print("\nDocument retrieval warning:")
+        print("Document retrieval warning:")
         print(f"Documentation search could not be completed: {error}")
         return []
 
@@ -245,7 +244,7 @@ def display_document_results(results):
             item.get("url", "")
         )
 
-        print(f"\n{displayed + 1}. {title}")
+        print(f"{displayed + 1}. {title}")
         print(f"Evidence score: {evidence_score:.2f}")
         print(f"Evidence: {snippet}")
 
@@ -259,7 +258,7 @@ def display_document_results(results):
             "No documentation fragments passed the evidence threshold."
         )
 
-    print("\nDocuments displayed:", displayed)
+    print("Documents displayed:", displayed)
 
 def run_guided_diagnostic(scenario):
     questions = get_questions_for_scenario(scenario)
@@ -270,10 +269,10 @@ def run_guided_diagnostic(scenario):
             f"{scenario['id']}."
         )
 
-    print("GUIDED DIAGNOSTIC")
+    print("diagnostics")
 
     print(
-        "\nPlease answer the following questions "
+        "Please answer the following questions "
         "to help identify the problem."
     )
 
@@ -312,7 +311,7 @@ def run_diagnostic():
             print("\nNo scenario was selected.")
             return
 
-        print("\nSelected diagnostic scenario:")
+        print("Selected diagnostic scenario:")
         print(f"Category: {scenario['category']}")
         print(f"Scenario: {scenario['name']}")
         print(f"Scenario ID: {scenario['id']}")
@@ -342,7 +341,7 @@ def run_diagnostic():
             answers=answers,
             diagnostic_result=diagnostic_result,
         )
-        print("\nSearching the Arduino documentation...")
+        print("Searching the Arduino documentation...")
 
         documents = run_document_retrieval(
             query=retrieval_query,
@@ -354,16 +353,16 @@ def run_diagnostic():
         print(f"Diagnostic branch: {diagnostic_result['branch_id']}")
         print(f"Diagnostic status: {diagnostic_result['status']}")
         print(
-            "\nThe recommendations are based on predefined "
+            "The recommendations are based on predefined "
             "diagnostic rules and Arduino documentation."
         )
 
     except KeyboardInterrupt:
-        print("\n\nDiagnostic session cancelled by the user.")
+        print("Diagnostic session cancelled by the user.")
 
     except Exception as error:
         print(f"Error: {error}")
-        print("\nTechnical details:")
+        print("Technical details:")
         traceback.print_exc()
 
 if __name__ == "__main__":
