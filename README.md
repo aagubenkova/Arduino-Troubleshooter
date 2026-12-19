@@ -91,7 +91,3 @@ Possible improvements include:
 - Adding support for more Arduino boards.
 - Developing a graphical user interface.
 - Adding automated tests and more detailed diagnostic explanations.
-
-## Project Scope
-
-The current version focuses exclusively on Arduino Uno R3 and common troubleshooting situations. It is an educational support tool and does not replace official technical documentation or professional hardware inspection.
