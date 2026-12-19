@@ -6,93 +6,96 @@
 <p align="center">
   <img width="760" height="480" alt="Демо" src="https://github.com/user-attachments/assets/ef5e1e92-7d42-45dc-bad1-f2443d257cd3" />
 </p>
+# Диагностическая система для Arduino Uno R3
 
-## Target Audience
-- Arduino beginners and students.
-- Electronics and programming enthusiasts.
-- Users experiencing common Arduino Uno R3 hardware or software issues.
-- Educators who need a simple troubleshooting support tool.
+## Целевая аудитория
 
-## Technologies and Libraries
+- Начинающие пользователи Arduino и студенты
+- Энтузиасты электроники и программирования
+- Пользователи, столкнувшиеся с типичными аппаратными или программными проблемами Arduino Uno R3
+- Преподаватели, которым нужен простой инструмент поддержки при диагностике неисправностей
 
-**Programming language:** Python 3.11
+## Технологии и библиотеки
 
-**Main libraries:**
+**Язык программирования:** Python 3.11
+
+**Основные библиотеки:**
+
 - **NumPy**
 - **Pandas**
 - **Scikit-learn**
-- **NLTK**.
+- **NLTK**
 - **Gensim**
 - **Matplotlib**
 - **NetworkX**
 
-## Diagnostic Features
+## Диагностические возможности
 
-The system includes 8 diagnostic categories and 9 scenarios:
+Система включает **8 диагностических категорий** и **9 сценариев**:
 
-1. USB Connection Issues
-2. Sketch Upload Errors
-3. Library and Driver Issues
-4. Power Supply Issues
-5. Compilation Errors
-6. Digital and Analog Pin Issues
-7. Sensor and Module Issues
-8. Serial Communication Issues
+1. Проблемы с USB-подключением
+2. Ошибки загрузки скетчей
+3. Проблемы с библиотеками и драйверами
+4. Проблемы с питанием
+5. Ошибки компиляции
+6. Проблемы с цифровыми и аналоговыми пинами
+7. Проблемы с датчиками и модулями
+8. Проблемы с последовательной связью
 
-The project combines:
-- **Guided diagnosis** — step-by-step questions for USB connection problems.
-- **Rule-based diagnosis** — predefined diagnostic rules for other scenarios.
-- **Document retrieval** — searches relevant technical documentation to provide additional support.
+Проект объединяет:
 
-## Data Collection and Preprocessing
+- **Пошаговую диагностику** — пошаговые вопросы для решения проблем с USB-подключением
+- **Диагностику на основе правил** — заранее заданные диагностические правила для остальных сценариев
+- **Поиск по документации** — поиск релевантной технической документации для дополнительной поддержки
 
-The research dataset was collected from official Arduino documentation and reference materials.
+## Сбор и предобработка данных
 
-The preprocessing pipeline included:
-- Text extraction and cleaning.
-- Removal of unnecessary formatting and noise.
-- Tokenization.
-- Lowercasing.
-- Stop-word removal.
-- Lemmatization.
-- Preparation of cleaned documents for further analysis.
+Исследовательский набор данных был собран из официальной документации Arduino и справочных материалов.
 
-The resulting research corpus contained 121 documents and approximately 40,879 tokens.
+Конвейер предобработки включал:
 
-## Methods Used
+- Извлечение и очистку текста
+- Удаление лишнего форматирования и шума
+- Токенизацию
+- Приведение к нижнему регистру
+- Удаление стоп-слов
+- Лемматизацию
+- Подготовку очищенных документов для дальнейшего анализа
 
-Several NLP and text-analysis methods were explored during development:
+Итоговый исследовательский корпус содержит **121 документ** и около **40 879 токенов**.
 
-- **TF-IDF** — identifies relevant documents based on textual similarity.
-- **Word2Vec** — explores semantic relationships between technical terms.
-- **LDA (Latent Dirichlet Allocation)** — explores thematic structures in the documentation.
-- **Knowledge Graph** — represents selected relationships between Arduino components and troubleshooting concepts.
-- **Rule-based reasoning** — connects predefined symptoms and diagnostic scenarios with possible causes and recommendations.
+## Используемые методы
 
-TF-IDF, Word2Vec, LDA, and the knowledge graph were used for research and analysis. The actual diagnostic decisions are based on predefined rules rather than a trained machine-learning classifier.
+В ходе разработки были исследованы несколько методов NLP и анализа текста:
 
-## Development Process
+- **TF-IDF** — выявление релевантных документов на основе текстового сходства
+- **Word2Vec** — исследование семантических связей между техническими терминами
+- **LDA (Latent Dirichlet Allocation)** — исследование тематической структуры документации
+- **Граф знаний** — представление отдельных связей между компонентами Arduino и понятиями диагностики неисправностей
+- **Логический вывод на основе правил** — сопоставление заранее заданных симптомов и диагностических сценариев с возможными причинами и рекомендациями
 
-The project was developed in several stages:
+> **Примечание:** TF-IDF, Word2Vec, LDA и граф знаний использовались для исследований и анализа. Фактические диагностические решения основаны на заранее заданных правилах, а не на обученном классификаторе машинного обучения.
 
-1. Collection of official Arduino documentation.
-2. Dataset inspection and preprocessing.
-3. Exploratory text analysis.
-4. TF-IDF document representation and retrieval.
-5. Word2Vec and LDA experiments.
-6. Construction of a curated knowledge graph.
-7. Development of diagnostic rules and scenarios.
-8. Integration and testing of the diagnostic workflow.
+## Процесс разработки
 
-## Future Development
+Проект разрабатывался в несколько этапов:
 
-Possible improvements include:
-- Adding more guided diagnostic scenarios.
-- Expanding the knowledge base with additional official documentation.
-- Improving document retrieval and relevance ranking.
-- Adding support for more Arduino boards.
-- Developing a graphical user interface.
-- Adding automated tests and more detailed diagnostic explanations.
+1. Сбор официальной документации Arduino
+2. Изучение и предобработка набора данных
+3. Разведочный анализ текста
+4. Представление документов на основе TF-IDF и поиск
+5. Эксперименты с Word2Vec и LDA
+6. Построение курируемого графа знаний
+7. Разработка диагностических правил и сценариев
+8. Интеграция и тестирование диагностического workflow
+
+## Перспективы развития
+
+Возможные улучшения:
+
+- Добавление новых сценариев пошаговой диагностики
+- Расширение базы знаний за счёт дополнительной официальной документации
+- Улучшение поиска документов и ранжирования релевантности
 <p align="center">
   <img width="216" height="215" alt="image" src="https://github.com/user-attachments/assets/4c8f2bc8-2bd2-4c0d-b7e6-1722ec3bc339" />
 </p>
