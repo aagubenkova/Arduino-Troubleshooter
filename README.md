@@ -15,13 +15,13 @@
 **Programming language:** Python 3.11
 
 **Main libraries:**
-- **NumPy** — numerical operations and data processing.
-- **Pandas** — dataset organization and analysis.
-- **Scikit-learn** — TF-IDF vectorization and text analysis.
-- **NLTK** — text preprocessing and lemmatization.
-- **Gensim** — Word2Vec and LDA experiments.
-- **Matplotlib** — data visualization.
-- **NetworkX** — knowledge graph construction and analysis.
+- **NumPy**
+- **Pandas**
+- **Scikit-learn**
+- **NLTK**.
+- **Gensim**
+- **Matplotlib**
+- **NetworkX**
 
 ## Diagnostic Features
 
