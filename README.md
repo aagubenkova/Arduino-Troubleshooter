@@ -93,6 +93,6 @@ Possible improvements include:
 - Adding support for more Arduino boards.
 - Developing a graphical user interface.
 - Adding automated tests and more detailed diagnostic explanations.
-
-<img width="436" height="437" alt="image" src="https://github.com/user-attachments/assets/4c8f2bc8-2bd2-4c0d-b7e6-1722ec3bc339" />
-
+<p align="center">
+  <img width="436" height="437" alt="image" src="https://github.com/user-attachments/assets/4c8f2bc8-2bd2-4c0d-b7e6-1722ec3bc339" />
+</p>
