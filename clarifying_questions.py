@@ -221,7 +221,7 @@ def validate_question_configuration():
 
         available_ids.add(question_id)
     if errors:
-        print("\nQUESTION CONFIGURATION ERRORS")
+        print("there're errors")
         for error in errors:
             print("-", error)
         return False
@@ -323,9 +323,7 @@ if __name__ == "__main__":
     configuration_ok = validate_question_configuration()
     conditions_ok = run_condition_tests()
 
-    print("\nOVERALL RESULT:")
-
     if configuration_ok and conditions_ok:
-        print("ALL TESTS PASSED")
+        print("passed")
     else:
-        print("SOME TESTS FAILED")
+        print("failed")
