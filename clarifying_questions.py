@@ -150,7 +150,7 @@ def display_question_instructions(question, answers):
         )
 
         if operating_system_instructions:
-            print("\nWhere to check:")
+            print("Where to check:")
             print(operating_system_instructions)
 
 
@@ -226,7 +226,7 @@ def validate_question_configuration():
             print("-", error)
         return False
 
-    print("\nQuestion configuration: PASSED")
+    print("Question configuration: passed")
     print(f"Configured questions: {len(questions)}")
     return True
 
