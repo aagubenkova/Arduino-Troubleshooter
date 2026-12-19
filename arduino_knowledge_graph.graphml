@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="relationship" attr.type="string"/>
+<key id="d2" for="node" attr.name="source_url" attr.type="string"/>
+<key id="d1" for="node" attr.name="category" attr.type="string"/>
+<key id="d0" for="node" attr.name="node_type" attr.type="string"/>
+<graph edgedefault="directed"><node id="Arduino Uno R3">
+  <data key="d0">Board</data>
+</node>
+<node id="USB">
+  <data key="d0">Interface</data>
+</node>
+<node id="Serial">
+  <data key="d0">Interface</data>
+</node>
+<node id="SPI">
+  <data key="d0">Interface</data>
+</node>
+<node id="I2C">
+  <data key="d0">Interface</data>
+</node>
+<node id="Digital Pin">
+  <data key="d0">Pin</data>
+</node>
+<node id="Analog Pin">
+  <data key="d0">Pin</data>
+</node>
+<node id="product">
+  <data key="d0">Document</data>
+  <data key="d1">Arduino Uno R3 Hardware</data>
+  <data key="d2">https://github.com/arduino/docs-content/blob/7e23c7fd606238663b30feaac4e097da0bbe79e1/content/hardware/uno/boards/uno-rev3/product.md</data>
+</node>
+<node id="tech-specs">
+  <data key="d0">Document</data>
+  <data key="d1">Arduino Uno R3 Hardware</data>
+  <data key="d2">https://github.com/arduino/docs-content/blob/7e23c7fd606238663b30feaac4e097da0bbe79e1/content/hardware/uno/boards/uno-rev3/tech-specs.md</data>
+</node>
+<node id="getting-started">
+  <data key="d0">Document</data>
+  <data key="d1">Arduino Uno R3 Hardware</data>
+  <data key="d2">https://github.com/arduino/docs-content/blob/7e23c7fd606238663b30feaac4e097da0bbe79e1/content/hardware/uno/boards/uno-rev3/tutorials/getting-started/getting-started.md</data>
+</node>
+<node id="digitalRead">
+  <data key="d0">Document</data>
+  <data key="d1">Digital I/O</data>
+  <data key="d2">https://github.com/arduino/reference-en/blob/b367b025a1eba4c78ec9ebe0f5766349f6d11c1c/Language/Functions/Digital%20IO/digitalRead.adoc</data>
+</node>
+<node id="pinMode">
+  <data key="d0">Document</data>
+  <data key="d1">Digital I/O</data>
+  <data key="d2">https://github.com/arduino/reference-en/blob/b367b025a1eba4c78ec9ebe0f5766349f6d11c1c/Language/Functions/Digital%20IO/pinMode.adoc</data>
+</node>
+<edge source="Arduino Uno R3" target="USB">
+  <data key="d3">HAS_INTERFACE</data>
+</edge>
+<edge source="Arduino Uno R3" target="Serial">
+  <data key="d3">HAS_INTERFACE</data>
+</edge>
+<edge source="Arduino Uno R3" target="SPI">
+  <data key="d3">HAS_INTERFACE</data>
+</edge>
+<edge source="Arduino Uno R3" target="I2C">
+  <data key="d3">HAS_INTERFACE</data>
+</edge>
+<edge source="Arduino Uno R3" target="Digital Pin">
+  <data key="d3">HAS_PIN</data>
+</edge>
+<edge source="Arduino Uno R3" target="Analog Pin">
+  <data key="d3">HAS_PIN</data>
+</edge>
+<edge source="Arduino Uno R3" target="product">
+  <data key="d3">DOCUMENTED_BY</data>
+</edge>
+<edge source="Arduino Uno R3" target="tech-specs">
+  <data key="d3">DOCUMENTED_BY</data>
+</edge>
+<edge source="Arduino Uno R3" target="getting-started">
+  <data key="d3">DOCUMENTED_BY</data>
+</edge>
+<edge source="Arduino Uno R3" target="digitalRead">
+  <data key="d3">DOCUMENTED_BY</data>
+</edge>
+<edge source="Arduino Uno R3" target="pinMode">
+  <data key="d3">DOCUMENTED_BY</data>
+</edge>
+<edge source="getting-started" target="USB">
+  <data key="d3">COVERS</data>
+</edge>
+<edge source="digitalRead" target="Digital Pin">
+  <data key="d3">COVERS</data>
+</edge>
+<edge source="pinMode" target="Digital Pin">
+  <data key="d3">COVERS</data>
+</edge>
+</graph></graphml>
