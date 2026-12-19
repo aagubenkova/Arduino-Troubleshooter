@@ -1,14 +1,3 @@
-"""
-Arduino Troubleshooter
-Diagnostic Rules for Arduino Uno R3
-
-This module contains predefined diagnostic rules for all
-registered diagnostic scenarios.
-
-Diagnostic approach:
-- USB_NO_PORT: guided diagnosis is handled by analyze_answers.py.
-- Other scenarios: rule-based diagnostic guidance.
-"""
 RULES = {
     "USB_NO_PORT": {
         "rule_id": "USB_NO_PORT",
