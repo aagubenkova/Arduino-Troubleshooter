@@ -669,7 +669,7 @@ def run_rule_tests():
         )
 
     if errors:
-        print("\nDIAGNOSTIC RULE TESTS: FAILED")
+        print("failed")
 
         for error in errors:
             print(f"- {error}")
