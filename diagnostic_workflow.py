@@ -138,7 +138,7 @@ def run_document_retrieval(query, scenario_id):
             results = results.get("results", [])
         return results
     except Exception as error:
-        print("\ndocument retrieval warning:")
+        print("document retrieval warning:")
         print(f"documentation search could not be completed: {error}")
         return []
 
@@ -163,7 +163,7 @@ def display_document_results(results):
             continue
         title = item.get("title", item.get("document_title", "untitled document"))
         source_url = item.get("source_url", item.get("url", ""))
-        print(f"\n{displayed + 1}. {title}")
+        print(f"{displayed + 1}. {title}")
         print(f"evidence score: {evidence_score:.2f}")
         print(f"evidence: {snippet}")
         if source_url:
@@ -201,7 +201,7 @@ def run_diagnostic():
         if not scenario:
             print("\nno scenario was selected.")
             return
-        print("\nselected diagnostic scenario:")
+        print("selected diagnostic scenario:")
         print(f"category: {scenario['category']}")
         print(f"scenario: {scenario['name']}")
         print(f"scenario id: {scenario['id']}")
@@ -220,7 +220,7 @@ def run_diagnostic():
             answers=answers,
             diagnostic_result=diagnostic_result,
         )
-        print("\nsearching the arduino documentation...")
+        print("searching the arduino documentation...")
         documents = run_document_retrieval(
             query=retrieval_query,
             scenario_id=scenario["id"],
@@ -229,12 +229,12 @@ def run_diagnostic():
         print(f"scenario: {scenario['name']}")
         print(f"diagnostic branch: {diagnostic_result['branch_id']}")
         print(f"diagnostic status: {diagnostic_result['status']}")
-        print("\nthe recommendations are based on predefined diagnostic rules and arduino documentation.")
+        print("the recommendations are based on predefined diagnostic rules and arduino documentation.")
     except KeyboardInterrupt:
         print("\n\ndiagnostic session cancelled by the user.")
     except Exception as error:
         print(f"error: {error}")
-        print("\ntechnical details:")
+        print("technical details:")
         traceback.print_exc()
 
 if __name__ == "__main__":
