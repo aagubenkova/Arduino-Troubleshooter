@@ -85,11 +85,17 @@ what exact device name does your operating system display for the connected boar
 status:
 needs_follow_up
 searching the arduino documentation...
-document retrieval warning:
-documentation search could not be completed: [Errno 2] No such file or directory: 'data/processed/documentation.csv'
+Loading documentation from: C:\Users\guben\OneDrive\Рабочий стол\Arduino_Troubleshooter_Colab\Arduino_Troubleshooter\data\processed\documentation.csv
+Documentation loaded successfully: 121 documents.
 documentation retrieval
-no documentation results were returned.
+1. troubleshooting-sketches
+evidence score: 0.64
+evidence: Then, check that the proper port is selected in the Tools > Serial Port menu (if your port doesn't appear, try restarting the IDE with the board connected to the computer):
+source: https://github.com/arduino/docs-content/blob/7e23c7fd606238663b30feaac4e097da0bbe79e1/content/learn/01.starting-guide/06.troubleshooting-sketches/troubleshooting-sketches.md
+
+documents displayed: 1
 scenario: Arduino Uno R3 is not detected
 diagnostic branch: USB_UNKNOWN_DEVICE
 diagnostic status: needs_follow_up
 the recommendations are based on predefined diagnostic rules and arduino documentation.
+PS C:\Users\guben\OneDrive\Рабочий стол\Arduino_Troubleshooter_Colab>
