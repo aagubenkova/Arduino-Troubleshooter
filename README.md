@@ -84,10 +84,13 @@ The project was developed in several stages:
 ## Future Development
 
 Possible improvements include:
-
 - Adding more guided diagnostic scenarios.
 - Expanding the knowledge base with additional official documentation.
 - Improving document retrieval and relevance ranking.
 - Adding support for more Arduino boards.
 - Developing a graphical user interface.
 - Adding automated tests and more detailed diagnostic explanations.
+
+
+<img width="412" height="175" alt="Снимок экрана 2026-12-19 112332" src="https://github.com/user-attachments/assets/95312e5c-fb3a-420f-af0a-ff42716da382" />
+
