@@ -3,8 +3,8 @@
   Arduino Uno R3 Troubleshooter is a rule-based diagnostic assistant designed to help users identify and resolve common problems when working with the Arduino Uno R3 board.
   The system provides diagnostic scenarios, possible causes, troubleshooting steps, recommendations, and links to official Arduino documentation
 </p>
-## Target Audience
 
+## Target Audience
 - Arduino beginners and students.
 - Electronics and programming enthusiasts.
 - Users experiencing common Arduino Uno R3 hardware or software issues.
