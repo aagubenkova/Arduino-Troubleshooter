@@ -5,9 +5,7 @@
 <p align="center">
   <img width="760" height="480" alt="Демо" src="https://github.com/user-attachments/assets/ef5e1e92-7d42-45dc-bad1-f2443d257cd3" />
 </p>
-<p align="center">
-  <a href="https://drive.google.com/file/d/1Ep4X_lAp4W0_HumYPLVyO9gvX3R7YOPC/view?usp=sharing">Воплощенная работа открывается по ссылке:</a>
-</p>
+
 
 
 ## Целевая аудитория
