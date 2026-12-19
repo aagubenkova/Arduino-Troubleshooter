@@ -4,7 +4,7 @@
   The system provides diagnostic scenarios, possible causes, troubleshooting steps, recommendations, and links to official Arduino documentation
 </p>
 <p align="center">
-  <img width="380" height="240" alt="Демо" src="https://github.com/user-attachments/assets/ef5e1e92-7d42-45dc-bad1-f2443d257cd3" />
+  <img width="760" height="480" alt="Демо" src="https://github.com/user-attachments/assets/ef5e1e92-7d42-45dc-bad1-f2443d257cd3" />
 </p>
 
 ## Target Audience
